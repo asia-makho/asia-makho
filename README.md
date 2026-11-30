@@ -1,36 +1,42 @@
 # Hi there, I'm Asia! 👋
 
-I'm a student at Igor Sikorsky Kyiv Polytechnic Institute (KPI), passionate about combining technology with science. I love exploring how complex systems work—from molecular biology to Linux environments and software architecture! 🧬💻
+I'm a Computer Science student at Igor Sikorsky Kyiv Polytechnic Institute (KPI), specialising in information technologies in biology and medicine. 🧬💻
 
-### 🔭 What I'm currently up to:
-- Building projects and expanding my knowledge in **Python** 🐍
-- Diving deep into Object-Oriented Programming with **C++** ⚙️ (currently working on my term paper!)
-- Exploring **Linux** system administration, configuring environments, and writing Bash scripts 🐧
-- Studying the fascinating world of molecular mechanisms and biology 🔬
+I like figuring out how things work, whether I'm tracing a Bash script, testing a Python application, or looking for patterns in cardiovascular data.
 
-### 🛠️ Languages and Tools:
+## 🔬 Selected projects
 
-**Backend:** 
+📦 **[Consumables Warehouse](https://github.com/asia-makho/kp04-warehouse)**  
+A Python application for tracking supplies. It records incoming batches, tracks items issued to departments, and calculates the stock on hand. On each pull request to `main`, GitHub Actions runs six tests before building and running the Docker image.
 
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
+📊 **Clustering cardiovascular data**  
+For a data mining project, I compared cluster separation criteria in Excel to see how the choice of criterion affects the number of clusters selected.
 
-**Frontend:** 
+## 🛠️ Languages and tools
 
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
+**Programming and data**
 
-**System & Environments:** 
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square)
+![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square)
 
-![Windows Server](https://img.shields.io/badge/Windows%20Server-0078D7?style=for-the-badge&logo=windows&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Bash](https://img.shields.io/badge/GNU%20Bash-4EAA25?style=for-the-badge&logo=GNU%20Bash&logoColor=white)
-![PyCharm](https://img.shields.io/badge/pycharm-143?style=for-the-badge&logo=pycharm&logoColor=black&color=black&labelColor=green)
-![VS Code](https://img.shields.io/badge/Visual%20Studio%20Code-0078d7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-![Visual Studio](https://img.shields.io/badge/Visual%20Studio-5C2D91.svg?style=for-the-badge&logo=visual-studio&logoColor=white)
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
+**Web**
 
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 
-### ⚡ Fun fact:
-I love finding the connection between different fields, whether it's understanding the etymology of words or figuring out how to animate math formulas with code! 🐢❤️
+**Systems and development**
+
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
+![Windows Server](https://img.shields.io/badge/Windows_Server-0078D4?style=flat-square)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
+
+## ⚡ Fun fact
+
+I can spend just as much time tracing the history of a word as figuring out how to animate a maths formula with code. 🐢❤️
