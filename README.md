@@ -9,6 +9,15 @@ I like figuring out how things work, whether I'm tracing a Bash script, testing 
 📦 **[Consumables Warehouse](https://github.com/asia-makho/PPPS_Warehouse)**  
 A Python application for tracking supplies. It records incoming batches, tracks items issued to departments, and calculates the stock on hand. On each pull request to `main`, GitHub Actions runs six tests before building and running the Docker image.
 
+🌐 **[Web Technologies Portfolio](https://github.com/asia-makho/asia-web)**  
+A collection of web applications created while studying web technologies and design. The projects cover responsive HTML/CSS layouts, JavaScript and RxJS, Book Finder and Todo List applications, a Vue 3 SPA, REST API integration, GitHub Actions CI/CD, and E2E testing.
+
+🧮 **[Calculator App](https://github.com/asia-makho/calculatorapp)**  
+A browser-based calculator built with HTML, CSS, and JavaScript. It provides an interactive interface for everyday arithmetic calculations.
+
+🔧 **[amakh REST API](https://github.com/lyndorind/amakh)**  
+A FastAPI REST service with PostgreSQL, Docker, automated tests, and an observability stack. The project includes OpenTelemetry telemetry, Prometheus, Loki, Tempo and Grafana, GitHub Actions CI/CD, JMeter load tests, SonarQube, Codecov, container signing and vulnerability scanning.
+
 ## 🛠️ Languages and tools
 
 **Programming and data**
