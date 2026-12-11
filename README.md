@@ -6,6 +6,9 @@ I like figuring out how things work, whether I'm tracing a Bash script, testing 
 
 ## 🔬 Selected projects
 
+🔧 **[amakh REST API](https://github.com/lyndorind/amakh)**  
+A FastAPI REST service with PostgreSQL, Docker, automated tests, and an observability stack. The project includes OpenTelemetry telemetry, Prometheus, Loki, Tempo and Grafana, GitHub Actions CI/CD, JMeter load tests, SonarQube, Codecov, container signing and vulnerability scanning.
+
 📦 **[Consumables Warehouse](https://github.com/asia-makho/PPPS_Warehouse)**  
 A Python application for tracking supplies. It records incoming batches, tracks items issued to departments, and calculates the stock on hand. On each pull request to `main`, GitHub Actions runs six tests before building and running the Docker image.
 
@@ -14,9 +17,6 @@ A collection of web applications created while studying web technologies and des
 
 🧮 **[Calculator App](https://github.com/asia-makho/calculatorapp)**  
 A browser-based calculator built with HTML, CSS, and JavaScript. It provides an interactive interface for everyday arithmetic calculations.
-
-🔧 **[amakh REST API](https://github.com/lyndorind/amakh)**  
-A FastAPI REST service with PostgreSQL, Docker, automated tests, and an observability stack. The project includes OpenTelemetry telemetry, Prometheus, Loki, Tempo and Grafana, GitHub Actions CI/CD, JMeter load tests, SonarQube, Codecov, container signing and vulnerability scanning.
 
 ## 🛠️ Languages and tools
 
@@ -43,6 +43,4 @@ A FastAPI REST service with PostgreSQL, Docker, automated tests, and an observab
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 ![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
 
-## ⚡ Fun fact
-
-I can spend just as much time tracing the history of a word as figuring out how to animate a maths formula with code. 🐢❤️
+***With love, ASIA***
