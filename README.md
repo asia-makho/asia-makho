@@ -9,9 +9,6 @@ I like figuring out how things work, whether I'm tracing a Bash script, testing 
 📦 **[Consumables Warehouse](https://github.com/asia-makho/PPPS_Warehouse)**  
 A Python application for tracking supplies. It records incoming batches, tracks items issued to departments, and calculates the stock on hand. On each pull request to `main`, GitHub Actions runs six tests before building and running the Docker image.
 
-📊 **Clustering cardiovascular data**  
-For a data mining project, I compared cluster separation criteria in Excel to see how the choice of criterion affects the number of clusters selected.
-
 ## 🛠️ Languages and tools
 
 **Programming and data**
