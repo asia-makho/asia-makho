@@ -1,4 +1,4 @@
-# Hi there, I'm Asia! 👋
+# Hi there, I'm ASIA! 👋
 
 I'm a Computer Science student at Igor Sikorsky Kyiv Polytechnic Institute (KPI), specialising in information technologies in biology and medicine. 🧬💻
 
@@ -43,4 +43,4 @@ A browser-based calculator built with HTML, CSS, and JavaScript. It provides an 
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 ![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
 
-***With love, ASIA***
+***With love, ASIA ❤️***
